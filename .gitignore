@@ -1,6 +1,5 @@
 *node_modules
 *.DS_Store
 *credentials.json
-*/version.js
 *redmine-config.json
 *package-lock.json
