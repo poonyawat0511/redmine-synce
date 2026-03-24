@@ -1,0 +1,26 @@
+{
+  "name": "redmine-synce",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "pkg . --targets node18-linux-x64,node18-macos-arm64 --output RedmineSync"
+  },
+  "pkg": {
+    "assets": [
+      "credentials.json"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "google-auth-library": "^9.0.0",
+    "google-spreadsheet": "^4.1.0",
+    "inquirer": "^8.2.5",
+    "pkg": "^5.8.1"
+  }
+}
